@@ -330,7 +330,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9c37f9ccba` | جَنْب الجّامِع. | ganb ig-gaami3. | al lado de la mezquita |  |
 | `c0b3960efd` | قُصاد البَنْك. | 2uSaad il-bank. | enfrente del banco |  |
 | `19915d5c1c` | لَوْ سَمَحْت، المَتْحَف فين؟ | law sama7t, il-mat7af feen? | conversation: Disculpa, ¿dónde está el museo? |  |
-| `5f2a161c05` | اِمْشي عَلى طول، وبَعْدين خُش شِمال. | imshi 3ala Tuul, wiba3diin jush shimaal. | conversation: Ve todo derecho y luego da vuelta a la izquierda. |  |
+| `5f2a161c05` | اِمْشي عَلى طول، وبَعْدين خُش شِمال. | imshi 3ala Tuul, wiba3deen jush shimaal. | conversation: Ve todo derecho y luego da vuelta a la izquierda. |  |
 | `a026de79ca` | لَأ، قُرَيِّب. جَنْب الجّامِع. | la2, 2urayyib. ganb ig-gaami3. | conversation: No, está cerca. Al lado de la mezquita. |  |
 | `f2bf29aa96` | شِمال، جَنْب الجّامِع. شُكْرًا! | shimaal, ganb ig-gaami3. shukran! | conversation: A la izquierda, al lado de la mezquita. ¡Gracias! |  |
 | `91ef0478ef` | العَفْو! | il-3afw! | conversation: ¡De nada! |  |
@@ -508,7 +508,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ec544d895d` | هَتِعْمِل إيه يَوْم الجُمْعة؟ | hati3mil eeh yoom il-gum3a? | conversation: ¿Qué vas a hacer el viernes? |  |
 | `a33af67eb9` | مِش عارْفة. نِروح السّينِما؟ | mish 3aarfa. niruu7 is-siinima? | conversation: No sé. ¿Vamos al cine? |  |
 | `b2e2a2f77a` | لَأ، يَلّا نُقْعُد عَلى النّيل. | la2, yalla nu23ud 3ala n-niil. | conversation: No, vamos a sentarnos junto al Nilo. |  |
-| `c96dfe2a63` | وبَعْدين نِتْعَشّى بَرّه. | wiba3diin nit3ashsha barra. | conversation: Y luego cenamos fuera. |  |
+| `c96dfe2a63` | وبَعْدين نِتْعَشّى بَرّه. | wiba3deen nit3ashsha barra. | conversation: Y luego cenamos fuera. |  |
 
 ## Unidad 17 · Los días
 
@@ -669,13 +669,13 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a23114cc84` | اِبْعَتْلي واتْس. | ib3atli waats. | mándame un WhatsApp (to a man) |  |
 | `4b16b7b254` | اِبْعَتيلي واتْس. | ib3atiili waats. | mándame un WhatsApp (to a woman) |  |
 | `1d491b41b1` | الموبايْل فَصَل شَحْن. | il-muubaayl faSal sha7n. | se me acabó la pila |  |
-| `87953f676b` | هَكَلِّمَك بَعْدين. | hakallimak ba3diin. | te llamo después |  |
+| `87953f676b` | هَكَلِّمَك بَعْدين. | hakallimak ba3deen. | te llamo después |  |
 | `078ced464a` | مِش سامْعَك. | mish saam3ak. | no te oigo |  |
 | `1f4142cff6` | ماشي، سَلام! | maashi, salaam! | bueno, ¡adiós! |  |
 | `0a37111133` | ألو، مُمْكِن أكَلِّم كَريم؟ | alu, mumkin akallim kariim? | conversation: Hola, ¿puedo hablar con Karim? |  |
 | `fce1644fbd` | أنا صاحْبِتُه. | ana Saa7bitu. | conversation: Soy una amiga suya. |  |
 | `724ad10cdc` | ثانْيَة واحْدة… لَأ، مِش هِنا دِلْوَقْتي. | saanya waa7da… la2, mish hina dilwa2ti. | conversation: Un momento… No, ahora no está. |  |
-| `4cb692db5a` | ماشي، هَكَلِّمُه بَعْدين. شُكْرًا! | maashi, hakallimu ba3diin. shukran! | conversation: Está bien, le llamo después. ¡Gracias! |  |
+| `4cb692db5a` | ماشي، هَكَلِّمُه بَعْدين. شُكْرًا! | maashi, hakallimu ba3deen. shukran! | conversation: Está bien, le llamo después. ¡Gracias! |  |
 
 ## Unidad 23 · En la ciudad
 
@@ -928,7 +928,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `6e0a33a1b9` | هَكون في البَيْت. | hakuun fi l-beet. | voy a estar en casa |  |
 | `403e029735` | إيه خُطَطَك؟ | eeh juTaTak? | ¿qué planes tienes? |  |
 | `0982cb3a83` | السَّنة الجّايَّة. | is-sana g-gaayya. | el próximo año |  |
-| `631a4968a9` | أشوفَك بَعْدين. | ashuufak ba3diin. | nos vemos luego |  |
+| `631a4968a9` | أشوفَك بَعْدين. | ashuufak ba3deen. | nos vemos luego |  |
 | `99124f4bb6` | يِمْكِن بُكْرة. | yimkin bukra. | tal vez mañana |  |
 | `67ac481dc0` | الدُّنْيا هَتْمَطَّر. | id-dunya hatmaTTar. | va a llover |  |
 | `0e90f4f851` | هَتِعْمِل إيه بُكْرة؟ | hati3mil eeh bukra? | ¿qué vas a hacer mañana? (to a man) |  |
@@ -939,7 +939,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8fae87d88f` | الشَّهْر الجّاي هَروح أسْوان. | ish-shahr ig-gaay haruu7 aswaan. | el próximo mes voy a Asuán |  |
 | `b8a4c5c243` | نِتْقابِل يَوْم الجُمْعة. | nit2aabil yoom il-gum3a. | nos vemos el viernes |  |
 | `bafc847d79` | هَتِعْمِل إيه الصَّيْف الجّاي؟ | hati3mil eeh iS-Seef ig-gaay? | conversation: ¿Qué vas a hacer el próximo verano? |  |
-| `4b02f1890b` | هَروح أسْوان، وبَعْدين هَرْجَع القاهِرة. | haruu7 aswaan, wiba3diin harga3 il-2aahira. | conversation: Voy a ir a Asuán, y luego voy a volver a El Cairo. |  |
+| `4b02f1890b` | هَروح أسْوان، وبَعْدين هَرْجَع القاهِرة. | haruu7 aswaan, wiba3deen harga3 il-2aahira. | conversation: Voy a ir a Asuán, y luego voy a volver a El Cairo. |  |
 | `2427bc1fc6` | وهَتِتْعَلِّم عَرَبي أكْتَر؟ | wihatit3allim 3arabi aktar? | conversation: ¿Y vas a aprender más árabe? |  |
 | `86b3474b58` | أكيد! هَدْرِس كُلّ يَوْم. | akiid! hadris kull yoom. | conversation: ¡Claro! Voy a estudiar todos los días. |  |
 | `1f68e82fd9` | ما شاءَ الله! بُكْرة هَتِتْكَلِّم زَيّ المَصْرِيّين. | ma shaa2 allaah! bukra hatitkallim zayy il-maSriyyiin. | conversation: ¡Mashallah! Pronto vas a hablar como los egipcios. |  |
@@ -1024,7 +1024,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `512c0d1ec1` | كان يا ما كان… | kaan ya ma kaan… | había una vez… |  |
 | `fe61c7be6e` | في يَوْم مِن الأيّام. | fi yoom min il-ayyaam. | un día |  |
 | `9877f36efe` | الأوِّل. | il-awwil. | primero |  |
-| `357d82010b` | وبَعْدين. | wiba3diin. | y luego |  |
+| `357d82010b` | وبَعْدين. | wiba3deen. | y luego |  |
 | `4397f05f17` | بَعْد كِده. | ba3d kida. | después de eso |  |
 | `881a4fc4c0` | فَجْأة. | fag2a. | de repente |  |
 | `c967ce5dbf` | في الآخِر. | fi l-aajir. | al final |  |
@@ -1032,13 +1032,13 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `95bcb83d23` | الشِّتا اللي فات رُحْت أسْوان. | ish-shita illi faat ru7t aswaan. | el invierno pasado fui a Asuán |  |
 | `d7512faaf0` | المَكان كان جَميل. | il-makaan kaan gamiil. | el lugar era hermoso |  |
 | `474c9fbeb1` | قابِلْت ناس كِتير. | 2aabilt naas kitiir. | conocí a mucha gente |  |
-| `87c5016cee` | وبَعْدين حَصَل إيه؟ | wiba3diin 7aSal eeh? | ¿y luego qué pasó? |  |
+| `87c5016cee` | وبَعْدين حَصَل إيه؟ | wiba3deen 7aSal eeh? | ¿y luego qué pasó? |  |
 | `ced85da826` | اِحْكيلي! | i7kiili! | ¡cuéntame! (to a man) |  |
 | `5752b240ca` | عايْزة أرْجَع هِناك تاني. | 3aayza arga3 hinaak taani. | quiero volver allá otra vez |  |
 | `c552fa33a7` | وعاشوا في تَبات ونَبات. | wi3aashu fi tabaat winabaat. | y vivieron felices para siempre |  |
-| `292a735634` | وبَعْدين حَصَل إيه؟ اِحْكيلي! | wiba3diin 7aSal eeh? i7kiili! | conversation: ¿Y luego qué pasó? ¡Cuéntame! |  |
+| `292a735634` | وبَعْدين حَصَل إيه؟ اِحْكيلي! | wiba3deen 7aSal eeh? i7kiili! | conversation: ¿Y luego qué pasó? ¡Cuéntame! |  |
 | `f791b23b38` | الأوِّل رَكِبْت فَلوكة في النّيل. وفَجْأة الهَوا وِقِف. | il-awwil rakibt faluuka fi n-niil. wifag2a l-hawa wi2if. | conversation: Primero me subí a una faluca en el Nilo. Y de repente se paró el viento. |  |
-| `2feab5f3bb` | وبَعْدين؟ | wiba3diin? | conversation: ¿Y luego? |  |
+| `2feab5f3bb` | وبَعْدين؟ | wiba3deen? | conversation: ¿Y luego? |  |
 | `df0cee7ed9` | قابِلْت ناس كِتير عَلى الفَلوكة، وغَنّينا سَوا. المَكان كان جَميل أوي. | 2aabilt naas kitiir 3ala l-faluuka, wighanniina sawa. il-makaan kaan gamiil awi. | conversation: Conocí a mucha gente en la faluca, y cantamos juntos. El lugar era hermoso. |  |
 
 ## The alphabet
