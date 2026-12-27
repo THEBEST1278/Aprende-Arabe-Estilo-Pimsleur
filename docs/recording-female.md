@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 930 recorded so far.
+For a woman: these are the forms a woman says. 0 of 971 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1120,3 +1120,49 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7fd4e3d6c3` | لام ألِف | laam alif | name of لا (letter) |  |
 | `6bb99406d2` | ألِف لام | alif laam | name of ال (letter) |  |
 | `ac35c726b8` | الشّاي | ish-shaay | example for ال: el té |  |
+
+## Short texts
+
+| File name | Árabe | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `0e46c3be43` | فاتِح | faati7 | Letreros en la calle: Abierto |  |
+| `83dd6b48d5` | قافِل النَّهارْده | 2aafil in-nahaarda | Letreros en la calle: Cerrado hoy |  |
+| `84f7cff4e0` | خُروج | juruug | Letreros en la calle: Salida |  |
+| `86166ba76d` | حَمّام | 7ammaam | Letreros en la calle: Baño |  |
+| `d1ab376475` | صَيْدَلِيَّة | Seedaliyya | Letreros en la calle: Farmacia |  |
+| `54ff68eecb` | أهْلًا! أنا اِسْمي مُنى. | ahlan! ana ismi muna. | Mona se presenta: ¡Hola! Me llamo Mona. |  |
+| `39979b8fed` | أنا ساكْنة في القاهِرة. | ana saakna fi l-2aahira. | Mona se presenta: Vivo en El Cairo. |  |
+| `9a16faa32c` | عَنْدي تَلاتين سَنة، وأنا مُدَرِّسة. | 3andi talaatiin sana, wana mudarrisa. | Mona se presenta: Tengo treinta años y soy maestra. |  |
+| `b76fd18f18` | أنا مِتْجَوِّزة، وعَنْدي طِفْلَيْن. | ana mitgawwiza, wi3andi Tifleen. | Mona se presenta: Estoy casada y tengo dos hijos. |  |
+| `37ddbd898a` | لَوْ سَمَحْت، روح السّوق. | law sama7t, ruu7 is-suu2. | La lista de compras: Por favor, ve al mercado. |  |
+| `f96eab3fc1` | لَوْ سَمَحْتي، روحي السّوق. | law sama7ti, ruu7i is-suu2. | La lista de compras: Por favor, ve al mercado. |  |
+| `9737747b25` | مِحْتاجين عيش ولَبَن وبيض. | mi7taagiin 3iish wilaban wibiiD. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `9cd3b93457` | وكيلو طَماطِم. | wikiilu TamaaTim. | La lista de compras: Y un kilo de tomates. |  |
+| `5a30f2f4c0` | ما تِشْتِريش سَمَك: دَه غالي أوي. | ma tishtiriish samak: da ghaali awi. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `c6ba8082e3` | شُكْرًا! أشوفَك بِاللَّيْل. | shukran! ashuufak bil-leel. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `c20497b503` | شُكْرًا! أشوفِك بِاللَّيْل. | shukran! ashuufik bil-leel. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `a53e1fc454` | أهْلًا! أنا دِلْوَقْتي في إسْكِنْدِرِيَّة. | ahlan! ana dilwa2ti fi iskindiriyya. | Un mensaje desde Alejandría: ¡Hola! Ahora estoy en Alejandría. |  |
+| `555af1991c` | دي أوِّل مَرّة ليّا هِنا، والمَدينة جَميلة أوي. | di awwil marra lyya hina, wil-madiina gamiila awi. | Un mensaje desde Alejandría: Es mi primera vez aquí, y es muy bonito. |  |
+| `f7207924bf` | إمْبارِح رُحْت المَتْحَف. | imbaari7 ru7t il-mat7af. | Un mensaje desde Alejandría: Ayer fui al museo. |  |
+| `1c13b39e5a` | الأكْل حِلْو أوي، ورِخيص. | il-akl 7ilw awi, wirijiiS. | Un mensaje desde Alejandría: La comida es muy buena y es barata. |  |
+| `cee805d509` | بُكْرة الدُّنْيا هَتْمَطَّر، عَشان كِده هَقْعُد في الفُنْدُق. | bukra d-dunya hatmaTTar, 3ashaan kida ha23ud fi l-fundu2. | Un mensaje desde Alejandría: Mañana va a llover, así que me quedo en el hotel. |  |
+| `66dd8cc0c5` | وَحَشْتِني! | wa7ashtini! | Un mensaje desde Alejandría: ¡Te extraño! |  |
+| `6beeaa7f2f` | وَحَشْتيني! | wa7ashtiini! | Un mensaje desde Alejandría: ¡Te extraño! |  |
+| `bfa6f7bc21` | أهْلًا يا حَبيبي! عامِل إيه النَّهارْده؟ | ahlan ya 7abiibi! 3aamil eeh in-nahaarda? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `616cd36e7b` | أهْلًا يا حَبيبْتي! عامْلة إيه النَّهارْده؟ | ahlan ya 7abiibti! 3aamla eeh in-nahaarda? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `690f4ed7f5` | ماما بِتْقول إن عَنْدَك سُخونِيَّة. | maama bit2uul in 3andak sujuuniyya. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `785c41a741` | ماما بِتْقول إن عَنْدِك سُخونِيَّة. | maama bit2uul in 3andik sujuuniyya. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `ebfad95673` | اِشْرَب شاي ونام كِتير. | ishrab shaay wnaam kitiir. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `a0d59836cd` | اِشْرَبي شاي ونامي كِتير. | ishrabi shaay wnaami kitiir. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `8d768e26ff` | ما تْروحْش الشُّغْل بُكْرة. | ma truu7sh ish-shughl bukra. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `f5123492c6` | ما تْروحيش الشُّغْل بُكْرة. | ma truu7iish ish-shughl bukra. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `ca5541e58d` | أنا بَصَلّيلَك. | ana baSalliilak. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `ff7e23a5bb` | أنا بَصَلّيلِك. | ana baSalliilik. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `0683150828` | سَلامْتَك! رَبِّنا يِخَلّيك! | salaamtak! rabbina yijalliik! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `3991e02096` | سَلامْتِك! رَبِّنا يِخَلّيكي! | salaamtik! rabbina yijalliiki! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `75aa907b9f` | في يَوْم، سارة راحِت السّوق. | fi yoom, saara raa7it is-suu2. | La billetera perdida: Un día, Sara fue al mercado. |  |
+| `efc4b43cc8` | فَجْأة قالِت: "فين مَحْفَظْتي؟" | fag2a 2aalit: "feen ma7faZti?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `330cfd247e` | كانِت قَلْقانة أوي. | kaanit 2al2aana awi. | La billetera perdida: Estaba muy preocupada. |  |
+| `08f608addd` | راجِل قال: "دي مَحْفَظْتِك؟" | raagil 2aal: "di ma7faZtik?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `1382702d5c` | "أيْوَه! شُكْرًا!" قالِت سارة. | "aywa! shukran!" 2aalit saara. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Sara. |  |
+| `f516224b3d` | في الآخِر كانِت مَبْسوطة. "الحَمْدُ لِلّه!" | fi l-aajir kaanit mabsuuTa. "il-7amdu lillaah!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

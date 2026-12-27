@@ -969,3 +969,38 @@ return {
   "يِهَنّيك": L("que te dé gusto (a un hombre)", ["te", "dé", "gusto"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "خُروج": { en: "salida", match: ["salida"] },
+  "حَمّام": { en: "baño", match: ["baño"] },
+  "وعَنْدي": { en: "y tengo", match: ["y tengo"] },
+  "طِفْلَيْن": { en: "dos hijos, dos niños", match: ["dos hijos"] },
+  "روح": { en: "ve (a un hombre)", match: ["ve"] },
+  "روحي": { en: "ve (a una mujer)", match: ["ve"] },
+  "مِحْتاجين": { en: "necesitamos", match: ["necesitamos"] },
+  "ولَبَن": { en: "y leche", match: ["leche"] },
+  "وبيض": { en: "y huevos", match: ["y huevos"] },
+  "وكيلو": { en: "y un kilo", match: ["y un kilo"] },
+  "تِشْتِريش": { en: "(no) compres", match: ["compres"] },
+  "ليّا": { en: "para mí, mi", match: ["mi"] },
+  "والمَدينة": { en: "y la ciudad", match: [] },
+  "ورِخيص": { en: "y barato", match: [] },
+  "الفُنْدُق": { en: "el hotel", match: ["el hotel"] },
+  "بِتْقول": { en: "(ella) dice", match: ["dice"] },
+  "إن": { en: "que (dice que…)", match: ["que"] },
+  "اِشْرَب": { en: "toma, bebe (a un hombre)", match: ["toma"] },
+  "ونام": { en: "y duerme (a un hombre)", match: ["y duerme"] },
+  "اِشْرَبي": { en: "toma, bebe (a una mujer)", match: ["toma"] },
+  "ونامي": { en: "y duerme (a una mujer)", match: ["y duerme"] },
+  "تْروحْش": { en: "(no) vayas (a un hombre)", match: ["vayas"] },
+  "تْروحيش": { en: "(no) vayas (a una mujer)", match: ["vayas"] },
+  "بَصَلّيلَك": { en: "oro por ti (a un hombre)", match: [] },
+  "بَصَلّيلِك": { en: "oro por ti (a una mujer)", match: [] },
+  "راحِت": { en: "(ella) fue", match: ["fue"] },
+  "قالِت": { en: "(ella) dijo", match: ["dijo"] },
+  "مَحْفَظْتي": { en: "mi billetera", match: ["mi billetera"] },
+  "راجِل": { en: "un hombre", match: ["un hombre"] },
+  "قال": { en: "(él) dijo", match: ["dijo"] },
+  "مَحْفَظْتِك": { en: "tu billetera (a una mujer)", match: ["tu billetera"] },
+});

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 933 recorded so far.
+For a man: these are the forms a man says. 0 of 950 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1123,3 +1123,25 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7fd4e3d6c3` | لام ألِف | laam alif | name of لا (letter) |  |
 | `6bb99406d2` | ألِف لام | alif laam | name of ال (letter) |  |
 | `ac35c726b8` | الشّاي | ish-shaay | example for ال: el té |  |
+
+## Short texts
+
+| File name | Árabe | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `0e46c3be43` | فاتِح | faati7 | Letreros en la calle: Abierto |  |
+| `83dd6b48d5` | قافِل النَّهارْده | 2aafil in-nahaarda | Letreros en la calle: Cerrado hoy |  |
+| `84f7cff4e0` | خُروج | juruug | Letreros en la calle: Salida |  |
+| `86166ba76d` | حَمّام | 7ammaam | Letreros en la calle: Baño |  |
+| `d1ab376475` | صَيْدَلِيَّة | Seedaliyya | Letreros en la calle: Farmacia |  |
+| `020b267227` | أهْلًا! آسِف، أنا مِتْأخَّر. | ahlan! aasif, ana mit2ajjar. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `963da515ec` | الدُّنْيا بِتْمَطَّر أوي. | id-dunya bitmaTTar awi. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `8ce56b361f` | أنا في الأوتوبيس. | ana fi l-ootuubiis. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `dbc945e8a4` | هَكون في القَهْوة كَمان عَشَر دَقايِق. | hakuun fi l-2ahwa kamaan 3ashar da2aayi2. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `da7f60c02f` | أنا جَعان أوي! أشوفَك بَعْدين! | ana ga3aan awi! ashuufak ba3deen! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `36811b6071` | أنا جَعان أوي! أشوفِك بَعْدين! | ana ga3aan awi! ashuufik ba3deen! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `75aa907b9f` | في يَوْم، سارة راحِت السّوق. | fi yoom, saara raa7it is-suu2. | La billetera perdida: Un día, Sara fue al mercado. |  |
+| `efc4b43cc8` | فَجْأة قالِت: "فين مَحْفَظْتي؟" | fag2a 2aalit: "feen ma7faZti?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `330cfd247e` | كانِت قَلْقانة أوي. | kaanit 2al2aana awi. | La billetera perdida: Estaba muy preocupada. |  |
+| `08f608addd` | راجِل قال: "دي مَحْفَظْتِك؟" | raagil 2aal: "di ma7faZtik?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `1382702d5c` | "أيْوَه! شُكْرًا!" قالِت سارة. | "aywa! shukran!" 2aalit saara. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Sara. |  |
+| `f516224b3d` | في الآخِر كانِت مَبْسوطة. "الحَمْدُ لِلّه!" | fi l-aajir kaanit mabsuuTa. "il-7amdu lillaah!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
